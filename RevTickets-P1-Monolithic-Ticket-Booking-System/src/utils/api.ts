@@ -310,7 +310,7 @@ export const savePaymentSuccess = async (paymentId: string, orderId: string, amo
 
 export const adminAPI = {
 	getStats: async () => {
-		return { totalBookings: 0, totalRevenue: 0, totalUsers: 0, totalEvents: 0 };
+		return { totalBookings: 0, totalRevenue: 0, totalUsers: 0, totalEvents: 0, totalMovies: 0 };
 	},
 
 	createEvent: async (event: any) => {
